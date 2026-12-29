@@ -17,6 +17,19 @@ st.markdown("""
     background: linear-gradient(135deg, #0b1026, #17143b, #251747);
     color: white;
 }
+/* Make all quiz questions readable on mobile */
+.stApp label,
+.stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stMarkdownContainer"],
+.stApp [data-testid="stMarkdownContainer"] p,
+.stApp .stSlider,
+.stApp .stTextInput {
+    color: #ffffff !important;
+}
+
+.stApp [data-testid="stWidgetLabel"] p {
+    color: #ffffff !important;
+}
 h1, h2, h3 {
     color: #e9d5ff !important;
 }
